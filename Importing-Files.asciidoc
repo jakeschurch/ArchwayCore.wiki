@@ -1,0 +1,7 @@
+TODO
+
+# Importing Files
+
+1. Files can be imported by using a full path reference or a web url address.
+2. If a Date of Transaction field is present, it needs to be in the format of `01-01-2000`.
+
